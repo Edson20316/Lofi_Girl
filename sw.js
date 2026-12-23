@@ -1,6 +1,6 @@
 /* Service worker : met l'app en cache pour qu'elle s'ouvre comme une vraie application.
    Les images et la radio viennent d'Internet : une connexion reste nécessaire pour elles. */
-const CACHE = 'lofi-app-v45';
+const CACHE = 'lofi-app-v46';
 const SHELL = [
   './', './index.html', './css/style.css', './js/app.js',
   './manifest.webmanifest',
